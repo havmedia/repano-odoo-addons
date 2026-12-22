@@ -46,5 +46,6 @@ block instead of as product lines::
             'hav_global_discount/static/tests/tours/*.js',
         ],
     },
+    'images': ['static/description/banner.png'],
     'installable': True,
 }

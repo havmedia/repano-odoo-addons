@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_inherit" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.repano.global.discount</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="sale.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='discount_sale_order_lines']" position="after">
+                <setting id="repano_global_discount" string="Global Discount" company_dependent="1"
+                         help="Printed in the totals block of quotations, orders and invoices">
+                    <div class="content-group">
+                        <div class="row mt-2">
+                            <label for="repano_global_discount_fixed_on" class="col-lg-5 o_light_label"/>
+                            <field name="repano_global_discount_fixed_on" class="col-lg-7"/>
+                        </div>
+                        <div class="mt-2">
+                            <field name="repano_global_discount_show_percent"/>
+                            <label for="repano_global_discount_show_percent" class="o_light_label"/>
+                        </div>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

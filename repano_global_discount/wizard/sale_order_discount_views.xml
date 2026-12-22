@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sale_order_line_wizard_form_inherit" model="ir.ui.view">
+        <field name="name">sale.order.discount.form.repano.global.discount</field>
+        <field name="model">sale.order.discount</field>
+        <field name="inherit_id" ref="sale.sale_order_line_wizard_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='discount_type']" position="after">
+                <field name="repano_has_global_discount" invisible="1"/>
+                <field name="repano_fixed_on" widget="radio" invisible="discount_type != 'amount'"/>
+                <field name="repano_replace_global_discount"
+                       invisible="discount_type == 'sol_discount' or not repano_has_global_discount"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

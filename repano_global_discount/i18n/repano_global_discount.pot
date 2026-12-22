@@ -1,0 +1,383 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* repano_global_discount
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 22:37+0000\n"
+"PO-Revision-Date: 2026-12-22 22:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/wizard/account_move_global_discount.py:0
+msgid "%(label)s %(percent)s%%"
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/models/global_discount_mixin.py:0
+msgid "%(label)s (%(percent)s%%)"
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/wizard/account_move_global_discount.py:0
+msgid "%(name)s - On products with the following taxes %(taxes)s"
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/wizard/account_move_global_discount.py:0
+msgid ""
+"A global discount can only be given on draft customer invoices and credit "
+"notes."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_res_company__repano_global_discount_fixed_on
+#: model:ir.model.fields,help:repano_global_discount.field_res_config_settings__repano_global_discount_fixed_on
+msgid ""
+"A global discount of 50.00 takes 50.00 off the untaxed amount (the VAT "
+"shrinks with it), or 50.00 off the total including taxes as in standard "
+"Odoo."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__discount_amount
+msgid "Amount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.repano_account_move_global_discount_form
+msgid "Apply"
+msgstr ""
+
+#. module: repano_global_discount
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.repano_account_move_global_discount_form
+msgid "Cancel"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_account_bank_statement_line__repano_global_discount_label
+#: model:ir.model.fields,help:repano_global_discount.field_account_move__repano_global_discount_label
+#: model:ir.model.fields,help:repano_global_discount.field_sale_order__repano_global_discount_label
+msgid "Caption of the discount row, e.g. 'Global Discount (15%)'."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__company_id
+msgid "Company"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__discount_type
+msgid "Discount Type"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_sale_order_discount
+msgid "Discount Wizard"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_global_discount_mixin__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_company__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_discount__display_name
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__repano_account_move_global_discount__discount_type__amount
+msgid "Fixed Amount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__fixed_on
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_discount__repano_fixed_on
+msgid "Fixed Amount Reduces"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_company__repano_global_discount_fixed_on
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_config_settings__repano_global_discount_fixed_on
+msgid "Fixed Global Discounts Reduce"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_res_company__repano_global_discount_show_percent
+#: model:ir.model.fields,help:repano_global_discount.field_res_config_settings__repano_global_discount_show_percent
+msgid ""
+"For a global discount given as a fixed amount, print the percentage of the "
+"net amount it represents, e.g. 'Global Discount (12.5%)'."
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/models/account_move.py:0
+#: code:addons/repano_global_discount/models/global_discount_mixin.py:0
+#: code:addons/repano_global_discount/wizard/account_move_global_discount.py:0
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.res_config_settings_view_form_inherit
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.view_move_form_inherit
+msgid "Global Discount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_bank_statement_line__repano_global_discount_percent
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move__repano_global_discount_percent
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order__repano_global_discount_percent
+msgid "Global Discount (%)"
+msgstr ""
+
+#. module: repano_global_discount
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.document_tax_totals_company_currency_template
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.document_tax_totals_template
+msgid "Global Discount (15%)"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_bank_statement_line__repano_global_discount_amount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move__repano_global_discount_amount
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order__repano_global_discount_amount
+msgid "Global Discount Amount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_bank_statement_line__repano_global_discount_label
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move__repano_global_discount_label
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order__repano_global_discount_label
+msgid "Global Discount Label"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move_line__repano_global_discount_percent
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_line__repano_global_discount_percent
+msgid "Global Discount Percentage"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_repano_account_move_global_discount
+msgid "Global Discount on Invoices"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_repano_global_discount_mixin
+msgid "Global discount in the totals block"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_bank_statement_line__repano_has_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move__repano_has_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__has_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order__repano_has_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_discount__repano_has_global_discount
+msgid "Has Global Discount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move_line__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_global_discount_mixin__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_company__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_config_settings__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_discount__id
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_line__id
+msgid "ID"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_account_move_line
+msgid "Journal Item"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__move_id
+msgid "Move"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_account_bank_statement_line__repano_global_discount_amount
+#: model:ir.model.fields,help:repano_global_discount.field_account_move__repano_global_discount_amount
+#: model:ir.model.fields,help:repano_global_discount.field_sale_order__repano_global_discount_amount
+msgid "Negative: what the global discount takes off the net amount."
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/models/global_discount_mixin.py:0
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.document_tax_totals_company_currency_template
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.document_tax_totals_template
+msgid "Net Amount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_bank_statement_line__repano_amount_before_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_account_move__repano_amount_before_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order__repano_amount_before_global_discount
+msgid "Net Amount before Global Discount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__discount_percentage
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__repano_account_move_global_discount__discount_type__percent
+msgid "Percentage"
+msgstr ""
+
+#. module: repano_global_discount
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.res_config_settings_view_form_inherit
+msgid "Printed in the totals block of quotations, orders and invoices"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_sale_order_discount__repano_replace_global_discount
+msgid ""
+"Remove the global discount given before (if the order still allows it) "
+"instead of adding a second one on top of it."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_repano_account_move_global_discount__replace_existing
+msgid ""
+"Remove the global discount given before instead of adding a second one."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_repano_account_move_global_discount__replace_existing
+#: model:ir.model.fields,field_description:repano_global_discount.field_sale_order_discount__repano_replace_global_discount
+msgid "Replace Existing Global Discount"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model,name:repano_global_discount.model_sale_order_line
+msgid "Sales Order Line"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_account_move_line__repano_global_discount_percent
+#: model:ir.model.fields,help:repano_global_discount.field_sale_order_line__repano_global_discount_percent
+msgid ""
+"Set on global discount lines made from a percentage: the percentage given."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_company__repano_global_discount_show_percent
+#: model:ir.model.fields,field_description:repano_global_discount.field_res_config_settings__repano_global_discount_show_percent
+msgid "Show Percentage of Fixed Global Discounts"
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/models/global_discount_mixin.py:0
+msgid "Subtotal (net)"
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/wizard/account_move_global_discount.py:0
+msgid "The discount amount cannot be negative."
+msgstr ""
+
+#. module: repano_global_discount
+#: model_terms:ir.ui.view,arch_db:repano_global_discount.repano_account_move_global_discount_form
+msgid ""
+"The discount is split over the tax rates of the invoice lines and printed\n"
+"                    in the totals block, not as invoice lines."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields,help:repano_global_discount.field_account_bank_statement_line__repano_global_discount_percent
+#: model:ir.model.fields,help:repano_global_discount.field_account_move__repano_global_discount_percent
+#: model:ir.model.fields,help:repano_global_discount.field_sale_order__repano_global_discount_percent
+msgid ""
+"The percentage given or, for a fixed amount, its share of the net amount."
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/wizard/account_move_global_discount.py:0
+msgid "The percentage must be between 0 and 100."
+msgstr ""
+
+#. module: repano_global_discount
+#. odoo-python
+#: code:addons/repano_global_discount/wizard/account_move_global_discount.py:0
+msgid "There is no invoice line to give a discount on."
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__repano_account_move_global_discount__fixed_on__gross
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__sale_order_discount__repano_fixed_on__gross
+msgid "Total incl. taxes"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__res_company__repano_global_discount_fixed_on__gross
+msgid "Total incl. taxes (Odoo standard)"
+msgstr ""
+
+#. module: repano_global_discount
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__repano_account_move_global_discount__fixed_on__net
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__res_company__repano_global_discount_fixed_on__net
+#: model:ir.model.fields.selection,name:repano_global_discount.selection__sale_order_discount__repano_fixed_on__net
+msgid "Untaxed amount"
+msgstr ""

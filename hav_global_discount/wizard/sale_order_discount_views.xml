@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sale_order_line_wizard_form_inherit" model="ir.ui.view">
+        <field name="name">sale.order.discount.form.hav.global.discount</field>
+        <field name="model">sale.order.discount</field>
+        <field name="inherit_id" ref="sale.sale_order_line_wizard_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='discount_type']" position="after">
+                <field name="hav_has_global_discount" invisible="1"/>
+                <field name="hav_fixed_on" widget="radio" invisible="discount_type != 'amount'"/>
+                <field name="hav_replace_global_discount"
+                       invisible="discount_type == 'sol_discount' or not hav_has_global_discount"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

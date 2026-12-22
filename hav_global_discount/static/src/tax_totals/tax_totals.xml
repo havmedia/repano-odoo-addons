@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <!-- Form view totals: the same rows as the printed totals block. -->
+    <t t-inherit="account.TaxTotalsField" t-inherit-mode="extension">
+        <xpath expr="//t[@t-foreach='totals.subtotals']" position="before">
+            <t t-if="totals.hav_global_discount">
+                <tr class="hav_global_discount_base">
+                    <td class="o_td_label">
+                        <label class="o_form_label o_tax_total_label" t-out="totals.hav_global_discount.base_label"/>
+                    </td>
+                    <td class="o_list_monetary">
+                        <span style="white-space: nowrap;" dir="ltr"
+                              t-out="formatMonetary(totals.hav_global_discount.base_amount_currency)"/>
+                    </td>
+                </tr>
+                <tr class="hav_global_discount">
+                    <td class="o_td_label">
+                        <label class="o_form_label o_tax_total_label" t-out="totals.hav_global_discount.label"/>
+                    </td>
+                    <td class="o_list_monetary">
+                        <span style="white-space: nowrap;" dir="ltr"
+                              t-out="formatMonetary(totals.hav_global_discount.amount_currency)"/>
+                    </td>
+                </tr>
+            </t>
+        </xpath>
+        <xpath expr="//label[@t-out='subtotal.name']" position="attributes">
+            <attribute name="t-out">totals.hav_global_discount and subtotal_first ? totals.hav_global_discount.subtotal_label : subtotal.name</attribute>
+        </xpath>
+    </t>
+</templates>

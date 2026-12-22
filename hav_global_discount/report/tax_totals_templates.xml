@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Totals block of invoices, quotations / orders and the portal
+        (account.document_tax_totals_template is the base of account.document_tax_totals
+        and sale.document_tax_totals):
+
+            Net Amount                 100.00
+            Global Discount (15%)      -15.00
+            Subtotal (net)              85.00
+            VAT 19%                     16.15
+            Total                      101.15
+
+        Documents without a global discount print exactly as before.
+    -->
+    <template id="document_tax_totals_template" inherit_id="account.document_tax_totals_template">
+        <xpath expr="//t[@t-foreach=&quot;tax_totals['subtotals']&quot;]" position="before">
+            <t t-set="hav_global_discount" t-value="tax_totals.get('hav_global_discount')"/>
+            <t t-if="hav_global_discount">
+                <tr class="o_subtotal hav_global_discount_base">
+                    <td><span t-out="hav_global_discount['base_label']">Net Amount</span></td>
+                    <td class="text-end">
+                        <span t-out="hav_global_discount['base_amount_currency']"
+                              t-options='{"widget": "monetary", "display_currency": currency}'
+                        >100.00</span>
+                    </td>
+                </tr>
+                <tr class="hav_global_discount">
+                    <td><span t-out="hav_global_discount['label']">Global Discount (15%)</span></td>
+                    <td class="text-end">
+                        <span class="text-nowrap"
+                              t-out="hav_global_discount['amount_currency']"
+                              t-options='{"widget": "monetary", "display_currency": currency}'
+                        >-15.00</span>
+                    </td>
+                </tr>
+            </t>
+        </xpath>
+        <xpath expr="//tr[hasclass('o_subtotal')]//span[@t-out=&quot;subtotal['name']&quot;]" position="attributes">
+            <attribute name="t-out">hav_global_discount['subtotal_label'] if hav_global_discount and subtotal_first else subtotal['name']</attribute>
+        </xpath>
+    </template>
+
+    <!-- Same rows in the company currency box of foreign currency invoices. -->
+    <template id="document_tax_totals_company_currency_template" inherit_id="account.document_tax_totals_company_currency_template">
+        <xpath expr="//t[@t-foreach=&quot;tax_totals['subtotals']&quot;]" position="before">
+            <t t-set="hav_global_discount" t-value="tax_totals.get('hav_global_discount')"/>
+            <t t-if="hav_global_discount">
+                <tr class="o_subtotal hav_global_discount_base">
+                    <td><span t-out="hav_global_discount['base_label']">Net Amount</span></td>
+                    <td class="text-end">
+                        <span t-out="hav_global_discount['base_amount']"
+                              t-options='{"widget": "monetary", "display_currency": currency}'
+                        >100.00</span>
+                    </td>
+                </tr>
+                <tr class="hav_global_discount">
+                    <td><span t-out="hav_global_discount['label']">Global Discount (15%)</span></td>
+                    <td class="text-end">
+                        <span class="text-nowrap"
+                              t-out="hav_global_discount['amount']"
+                              t-options='{"widget": "monetary", "display_currency": currency}'
+                        >-15.00</span>
+                    </td>
+                </tr>
+            </t>
+        </xpath>
+        <xpath expr="//tr[hasclass('o_subtotal')]//span[@t-out=&quot;subtotal['name']&quot;]" position="attributes">
+            <attribute name="t-out">hav_global_discount['subtotal_label'] if hav_global_discount and subtotal_first else subtotal['name']</attribute>
+        </xpath>
+    </template>
+</odoo>

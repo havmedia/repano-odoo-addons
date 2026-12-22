@@ -1,6 +1,6 @@
 # Repano Odoo Addons
 
-A collection of small, independent Odoo modules by [HAV Media](https://hav.media).
+A collection of small, independent Odoo modules by [Repano GmbH](https://repano.de).
 Each module stands on its own; install only the ones you need.
 
 Branches follow the Odoo version (`19.0`, ...).

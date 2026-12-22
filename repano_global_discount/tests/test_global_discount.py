@@ -95,7 +95,7 @@ class TestRepanoGlobalDiscount(AccountTestInvoicingCommon):
         # Net amount + discount = subtotal (net) = untaxed amount of the document.
         self.assertAlmostEqual(base + amount, record.amount_untaxed)
         self.assertAlmostEqual(record.tax_totals['subtotals'][0]['base_amount_currency'], record.amount_untaxed)
-        # Same figures on the plain fields (HAV Report Builder & co).
+        # Same figures on the plain fields (custom reports, report builders).
         self.assertTrue(record.repano_has_global_discount)
         self.assertAlmostEqual(record.repano_amount_before_global_discount, base)
         self.assertAlmostEqual(record.repano_global_discount_amount, amount)

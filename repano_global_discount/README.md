@@ -1,4 +1,4 @@
-# HAV Global Discount
+# Repano Global Discount
 
 A global discount (Gesamtrabatt), as a percentage or a fixed amount, printed in the
 **totals block** of quotations, sales orders and invoices instead of as product lines.
@@ -79,9 +79,9 @@ The percentage shown is the one entered if it still explains the amount, within 
 lines' rounding. Otherwise (lines added after the discount, an invoice billing only part
 of the order, two discounts stacked) the effective share of the net amount is shown.
 
-## HAV Report Builder
+## Custom reports and report builders
 
-No dependency in either direction. Plain fields on `sale.order` and `account.move`:
+Plain fields on `sale.order` and `account.move`:
 
 | Field | Example |
 |---|---|
@@ -91,7 +91,7 @@ No dependency in either direction. Plain fields on `sale.order` and `account.mov
 | `repano_global_discount_percent` | 15.0 |
 | `repano_global_discount_label` | "Gesamtrabatt (15%)" (customer language) |
 
-In a *Totals* element:
+In a report builder's totals element (e.g. the HAV Report Builder):
 
 * Row *Nettobetrag*: expr `o.repano_amount_before_global_discount`, condition `o.repano_has_global_discount`
 * Row with label `{{ o.repano_global_discount_label }}`: expr `o.repano_global_discount_amount`, condition `o.repano_has_global_discount`

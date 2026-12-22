@@ -1,10 +1,10 @@
 {
-    'name': 'HAV Global Discount',
+    'name': 'Repano Global Discount',
     'summary': 'Global discount (percent or fixed amount) shown in the totals block '
                'of quotations, orders and invoices instead of as product lines',
     'description': """
-Global discount in the totals block
-===================================
+Repano Global Discount
+======================
 
 A global discount (Gesamtrabatt) is booked the standard Odoo way - one
 discount line per tax combination, so VAT, journal items and e-invoicing
@@ -19,11 +19,11 @@ block instead of as product lines::
 
 * Percent or fixed amount, on quotations / orders and on customer invoices
 * For a fixed amount the effective percentage is shown (configurable)
-* Same figures in the PDF, the portal, the form view and for the
-  HAV Report Builder (plain fields on the document)
+* Same figures in the PDF, the portal, the form view and for custom
+  reports and report builders (plain fields on the document)
 """,
-    'author': 'HAV Media GmbH',
-    'website': 'https://hav.media',
+    'author': 'Repano GmbH',
+    'website': 'https://repano.de',
     'category': 'Sales/Sales',
     'version': '19.0.1.0.0',
     'license': 'LGPL-3',
